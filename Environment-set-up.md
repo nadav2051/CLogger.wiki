@@ -10,3 +10,7 @@ The IDE used is **Eclipse**:
 Additional necessary dependency is the Java Development Kit (JDK):
 
 [Java SDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+# First project
+Open new C Project by selecting **File->New->New C/C++ Project**, create **Makefile Project**.
+
