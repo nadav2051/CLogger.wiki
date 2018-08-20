@@ -14,3 +14,9 @@ Additional necessary dependency is the Java Development Kit (JDK):
 # First project
 Open new C Project by selecting **File->New->New C/C++ Project**, create **Makefile Project**.
 
+Try to run Project->Build
+
+If encountered by the message 'Build not configured correctly', it may be due to the fact no linux buildtools are installed or are in the PATH env. variable.
+
+An easy way to get the necessary tools is installing git for Windows.
+
